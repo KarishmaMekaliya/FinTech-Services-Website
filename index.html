@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FinTech Services</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>FinTech Solutions</h1>
+    <nav>
+      <a href="#services">Services</a>
+      <a href="#quiz">Quiz</a>
+      <a href="#blog">Blog</a>
+      <a href="#" id="openFormBtn">Request Services</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h2>Smart Financial Solutions for a Digital World</h2>
+    <p>Empowering businesses with secure and innovative payment technologies.</p>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="services">
+    <h2>Our Services</h2>
+    <div class="service-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/1077/1077874.png" alt="Finance Icon">
+      <h3>Financial Consulting</h3>
+      <p>Expert advice for better money management and investments.</p>
+    </div>
+    <div class="service-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/3040/3040978.png" alt="Stats Icon">
+      <h3>Analytics & Insights</h3>
+      <p>Data-driven insights to grow your business effectively.</p>
+    </div>
+    <div class="service-box">
+      <img src="https://cdn-icons-png.flaticon.com/512/1936/1936112.png" alt="Digital Wallet Icon">
+      <h3>Digital Payments</h3>
+      <p>Seamless and secure digital wallet solutions.</p>
+    </div>
+  </section>
+
+  <!-- Quiz Section -->
+  <section id="quiz" class="quiz">
+    <h2>🎮 Spot the Fraud Game</h2>
+    <p>Can you identify safe vs unsafe actions?</p>
+    <button id="playBtn">Play Now</button>
+
+    <div id="quizContainer" style="display:none; margin-top:15px;">
+      <p><strong>Question:</strong> You receive an email asking for your bank PIN. What should you do?</p>
+      <button onclick="checkAnswer(false)">Enter PIN</button>
+      <button onclick="checkAnswer(true)">Ignore & Report</button>
+      <p id="result"></p>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section id="blog" class="blog">
+    <h2>Our Blog</h2>
+    <article>
+      <img src="https://cdn-icons-png.flaticon.com/512/3707/3707879.png" alt="Client Collaboration Icon" style="width:100%; max-width:60px; height:auto;">
+      <h3>How We Help Clients</h3>
+      <p>We guide businesses in adopting secure, innovative financial tools. From fraud prevention to digital transformation, our expertise ensures growth and resilience in the fintech space.</p>
+    </article>
+  </section>
+
+  <!-- Popup Form -->
+  <div id="popupForm" class="popup-form">
+    <div class="form-content">
+      <span class="closeBtn">&times;</span>
+      <h2>Request More Services</h2>
+      <form>
+        <label for="name">Name:</label>
+        <input type="text" id="name" required>
+        <label for="email">Email:</label>
+        <input type="email" id="email" required>
+        <label for="service">Service Needed:</label>
+        <textarea id="service" rows="4" required></textarea>
+        <button type="submit">Submit</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 FinTech Solutions. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
